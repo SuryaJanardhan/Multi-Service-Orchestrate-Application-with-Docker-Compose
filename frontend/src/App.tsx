@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 
 interface ServiceInfo {
   status: 'connected' | 'failed' | 'disconnected' | 'loading';
